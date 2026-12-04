@@ -12,16 +12,9 @@
 | Careers | [https://www.medlife.ro/cariere/lista-joburi](https://www.medlife.ro/cariere/lista-joburi) |
 | Last Scraped | 2026-12-04 |
 
-## Current Job Listings (44)
+## Current Job Listings (43)
 
-_Generated: 2026-12-04T14:24:21.714Z_
-
-### Medic Reumatolog - MedLife Floreasca
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/25120](https://www.medlife.ro/cariere/job-apply/25120)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
+_Generated: 2026-12-04T14:42:02.279Z_
 
 ### Medic Neurolog - MedLife Unirii
 
