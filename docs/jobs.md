@@ -14,7 +14,7 @@
 
 ## Current Job Listings (44)
 
-_Generated: 2026-12-16T01:57:59.424Z_
+_Generated: 2026-12-16T16:45:38.126Z_
 
 ### Medic Reumatolog - MedLife Floreasca
 
