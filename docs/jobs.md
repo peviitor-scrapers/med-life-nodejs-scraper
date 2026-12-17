@@ -10,18 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CALEA GRIVITEI, NR.365 |
 | Website | [https://www.medlife.ro](https://www.medlife.ro) |
 | Careers | [https://www.medlife.ro/cariere/lista-joburi](https://www.medlife.ro/cariere/lista-joburi) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (44)
+## Current Job Listings (43)
 
-_Generated: 2026-12-16T16:45:38.126Z_
-
-### Medic Reumatolog - MedLife Floreasca
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/25120](https://www.medlife.ro/cariere/job-apply/25120)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
+_Generated: 2026-12-17T12:29:30.638Z_
 
 ### Medic Neurolog - MedLife Unirii
 
