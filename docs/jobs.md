@@ -10,53 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CALEA GRIVITEI, NR.365 |
 | Website | [https://www.medlife.ro](https://www.medlife.ro) |
 | Careers | [https://www.medlife.ro/cariere/lista-joburi](https://www.medlife.ro/cariere/lista-joburi) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2027-01-01 |
 
-## Current Job Listings (44)
+## Current Job Listings (38)
 
-_Generated: 2026-12-30T13:44:57.939Z_
-
-### Medic Reumatolog - MedLife Floreasca
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/25120](https://www.medlife.ro/cariere/job-apply/25120)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Medic Neurolog - MedLife Unirii
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/13238](https://www.medlife.ro/cariere/job-apply/13238)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Medic Cardiolog - MedLife Baneasa
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/9864](https://www.medlife.ro/cariere/job-apply/9864)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Receptionist - MedLife - Iasi
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/25114](https://www.medlife.ro/cariere/job-apply/25114)
-- **Work Mode:** on-site
-- **Location:** Iasi
-- **Status:** scraped
-
-### Medic Radiolog Imagistica CT - MedLife Favorit
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/9166](https://www.medlife.ro/cariere/job-apply/9166)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Medici specialisti / primari - Clinici & Spitale MedLife
-
-- **URL:** [https://www.medlife.ro/cariere/job-apply/10932](https://www.medlife.ro/cariere/job-apply/10932)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
+_Generated: 2027-01-01T14:35:28.807Z_
 
 ### Medic Cardiolog - Spitalul de Ortopedie MedLife
 
@@ -79,16 +37,16 @@ _Generated: 2026-12-30T13:44:57.939Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Asistent medical generalist - Clinica MedLife Baneasa
+### Asistenti Generalisti - ATI - Spitalul de Ortopedie
 
-- **URL:** [https://www.medlife.ro/cariere/job-apply/4396](https://www.medlife.ro/cariere/job-apply/4396)
+- **URL:** [https://www.medlife.ro/cariere/job-apply/5395](https://www.medlife.ro/cariere/job-apply/5395)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Asistenti Generalisti - ATI - Spitalul de Ortopedie
+### Asistent medical generalist - Clinica MedLife Baneasa
 
-- **URL:** [https://www.medlife.ro/cariere/job-apply/5395](https://www.medlife.ro/cariere/job-apply/5395)
+- **URL:** [https://www.medlife.ro/cariere/job-apply/4396](https://www.medlife.ro/cariere/job-apply/4396)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -240,16 +198,16 @@ _Generated: 2026-12-30T13:44:57.939Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Biolog - Imunologie - Laborator Grivita
+### Medic Psihiatru - Clinica Sfanta Maria Plaza
 
-- **URL:** [https://www.medlife.ro/cariere/job-apply/9936](https://www.medlife.ro/cariere/job-apply/9936)
+- **URL:** [https://www.medlife.ro/cariere/job-apply/9656](https://www.medlife.ro/cariere/job-apply/9656)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Medic Psihiatru - Clinica Sfanta Maria Plaza
+### Biolog - Imunologie - Laborator Grivita
 
-- **URL:** [https://www.medlife.ro/cariere/job-apply/9656](https://www.medlife.ro/cariere/job-apply/9656)
+- **URL:** [https://www.medlife.ro/cariere/job-apply/9936](https://www.medlife.ro/cariere/job-apply/9936)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
